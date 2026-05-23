@@ -1,6 +1,0 @@
-    {
-        "Headerlink":"(//a[text()='AI-Native Platform'])[1]",
-        "userProfile":"div.user-menu__user",
-        "profileSetting":"(//a[text()='Profile settings'])[1]",
-        "logout":"(//a[text()='Log out'])[1]"
-    }
