@@ -1,0 +1,12 @@
+{
+    "email":"(//input[@id='edit-name'])[1]",
+    "password":"(//input[@id='edit-pass'])[1]",
+    "loginButton":"//input[@value='Log in']",
+    "forgotLink":"//a[normalize-space()='Forgot your password?']",
+    "createAccount":"//a[normalize-space()='or create an account']",
+    "community":"//a[@href='https://community.creatio.com/']//*[name()='svg']",
+    "loginHeader":"//h1[text()='Log in']",
+    "forgotpasswordPage":"//h1[text()='Password recovery']",
+    "invalidCredentials":"//div[@class='messages__content']"
+
+}

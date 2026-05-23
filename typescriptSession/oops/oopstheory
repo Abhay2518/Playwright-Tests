@@ -1,0 +1,34 @@
+# class:- 
+class is a template that is going to provide a more structure and systematic way to define all data, methods, and object together 
+at one place
+
+# object:- 
+Object is nothing but a new instance of the class. (it is xerox copy of the original class)
+syntax of object:  variablename= new classmame();    (In ts we dont use classname before var name)
+
+# constructor:
+constructor is a default method created by TS every time we are going to create a new class that is going to intialize
+all the properties of the class when we are going to create an object
+
+# inheritance:
+it is a concept of extracting parent class properties into the child class without creating any object 
+
+1. single inheritance ==> class2 extends class1
+2. Multi level inheritance ==> class2 extends class1 , class3 extends class2
+3. Hierarchical inheritance  ==> class 2 extends class 1, class 3 extend class 1 
+4. Multiple inheritance (This is not supported in TS normal classes, but we can achieve same using interfaces)  ==> class 3 extends class1, class2
+   that means multiple parent class access at a time which is not allowed
+
+
+## this and super keyword
+
+1. this:- it refer to the current class instance (instance means object)
+2. super:- it refer to the superclass or parent class instance
+
+
+
+
+
+
+
+
